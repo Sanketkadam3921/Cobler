@@ -1,0 +1,77 @@
+/* Bootstrap CSS Import */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.0/font/bootstrap-icons.min.css');
+
+/* Custom styles for login component */
+.login-background {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.login-card {
+  border-radius: 15px;
+  max-width: 400px;
+  width: 100%;
+}
+
+.login-icon-container {
+  width: 60px;
+  height: 60px;
+}
+
+.login-form-control {
+  border-radius: 10px;
+}
+
+.login-button {
+  border-radius: 10px;
+}
+
+/* Additional mobile responsiveness */
+@media (max-width: 576px) {
+  .login-card .card-body {
+    padding: 2rem 1.5rem !important;
+  }
+  
+  .login-icon-container {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .login-icon-container i {
+    font-size: 20px !important;
+  }
+}
+
+/* Custom focus states */
+.login-form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Success state styles */
+.success-card {
+  max-width: 400px;
+  width: 100%;
+}
+
+/* Animation for smooth transitions */
+.login-card,
+.success-card {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
